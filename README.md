@@ -3,12 +3,13 @@
 A beginner-friendly e-commerce Single Page Application built with **React + Vite**.
 
 ## 🌐 Live Demo
-> _(Add your Vercel/Netlify link here after deploying)_
+(https://my-ecommerce-jade-eta.vercel.app/)
 
 ---
 
 ## 📸 Screenshots
-> _(Add screenshots here after building the project)_
+<img width="1918" height="968" alt="image" src="https://github.com/user-attachments/assets/e7b44c32-b00c-471d-9659-94ffe0d46851" />
+
 
 ---
 
@@ -113,7 +114,7 @@ This project uses [FakeStoreAPI](https://fakestoreapi.com) as a mock backend.
 
 ## 👤 Author
 
-- **Your Name** — [GitHub](https://github.com/YOUR_USERNAME)
+- **Tien** — [GitHub](https://github.com/YOUR_USERNAME)
 
 ---
 
